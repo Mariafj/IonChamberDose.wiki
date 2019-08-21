@@ -9,4 +9,4 @@ The program can be used to calculate the dose in a ROOS ion chamber placed with 
 * remember the water-equivalent thickness of the ROOS chamber is 1.3 mm.
 * The program writes which parameter is used to correct the field dose to Gy. If the parameter "Field Dose Normalization" is different from 100%, the calculated dose will probably not be correct. This will be changed at some point.
 
-![IonChamberDose](https://www.dropbox.com/s/y272cgddm6aw97b/Ionchamberdose_130819.JPG?dl=0)
+[IonChamberDose](https://www.dropbox.com/s/y272cgddm6aw97b/Ionchamberdose_130819.JPG?dl=0)
